@@ -58,6 +58,9 @@ const { code, caption } = Astro.props;
       theme: isDarkMode() ? 'dark' : 'neutral',
       securityLevel: 'strict',
       fontFamily: 'inherit',
+      // mermaid 12 で既定が ELK レイアウトと neo の見た目に変わったため、11 までの見た目を明示的に保つ
+      layout: 'dagre',
+      look: 'classic',
       flowchart: {
         curve: 'basis',
         htmlLabels: true,

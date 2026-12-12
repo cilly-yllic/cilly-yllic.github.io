@@ -18,21 +18,19 @@
     "prepare": "lefthook install"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.4.4",
-    "mermaid": "^11.17.2"
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
+    "mermaid": "^12.4.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "lefthook": "^2.2.2",
-    "oxfmt": "^0.75.0",
-    "oxlint": "^1.90.0",
+    "lefthook": "^2.3.1",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "typescript": "^6.0.3"
   },
   "overrides": {
-    "mermaid": {
-      "katex": "^0.18.2"
-    }
+    "css-what": "^8.1.0"
   }
 }
